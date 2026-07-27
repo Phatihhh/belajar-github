@@ -1,4 +1,4 @@
-# belajar-github
+# belajar-github-fatih
 
 # fatih zahran
 ## 12 RPL 2
